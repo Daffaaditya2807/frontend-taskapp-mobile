@@ -2,6 +2,16 @@
 
 Task App adalah aplikasi Flutter untuk autentikasi dan pengelolaan task. Project ini memakai pendekatan feature-first dengan pemisahan layer `data`, `domain`, dan `presentation`.
 
+## Screenshots
+
+| Splash Screen | Login | Daftar Task |
+| --- | --- | --- |
+| <img src="docs/splash_screen.jpg" alt="Splash Screen" width="220"> | <img src="docs/login.jpg" alt="Login" width="220"> | <img src="docs/task.jpg" alt="Daftar Task" width="220"> |
+
+| Tambah Task | Detail Task | Edit Task |
+| --- | --- | --- |
+| <img src="docs/tambak%20task.jpg" alt="Tambah Task" width="220"> | <img src="docs/detail%20task.jpg" alt="Detail Task" width="220"> | <img src="docs/edit%20task.jpg" alt="Edit Task" width="220"> |
+
 ## Cara Menjalankan Project
 
 Pastikan Flutter SDK sudah terpasang dan device/emulator tersedia.
